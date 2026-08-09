@@ -1,4 +1,4 @@
-FROM redhat/ubi8-minimal:latest
+FROM redhat/ubi8:latest
 MAINTAINER IT-DT team (service@it-dt.pl) 
 
 ENV PATH=$PATH:/usr/ProReports.utf8
