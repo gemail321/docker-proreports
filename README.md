@@ -160,5 +160,5 @@ Password: admin
 
 # Related links
 
-* [Official site of ProReports](https://www.proreports.pl)
-* [Wiki help for ProReports](https://wiki.proreports.pl/)
+* [Official site of ProReports](https://www.it-dt.pl)
+* [Wiki help for ProReports](https://wiki.it-dt.pl/)
