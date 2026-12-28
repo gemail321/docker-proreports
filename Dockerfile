@@ -1,10 +1,10 @@
-FROM redhat/ubi8:latest
+FROM redhat/ubi9:latest
 MAINTAINER IT-DT team (service@it-dt.pl) 
 
 ENV PATH=$PATH:/usr/ProReports.utf8
-ENV VERSION=3.1.29h.r64
-ENV RELEASE=260706
-ENV JAVA_HOME=/usr/ProReports.utf8/JRE/openjdk1.8.0_482
+ENV VERSION=3.2.29h.r64
+ENV RELEASE=261226
+ENV JAVA_HOME=/usr/ProReports.utf8/JRE/openjdk1.8.0_514
 ENV TZ=Europe/Warsaw
 
 EXPOSE 8080
