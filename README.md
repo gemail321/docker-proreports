@@ -53,13 +53,15 @@ docker run -itd -p 8080:8080 -v /dir_with_drivers:/libjar --name proreports gema
 
 * ENV_JAVA_OPTS - Additional java options
 * ENV_REPO_LIBJAR (default: libjar) -  Directory with own java library or jdbc drivers
-* ENV_REPO_JETTY default:jetty.xml) - Configuration file for databases as JNDI and for server JETTY (used together with --config)
-* ENV_REPO_KEYSTORE default:keystore) - Configuration file  keystore  for server JETTY (used together with --config)
-* ENV_REPO_WEBDEF default:webdefault.xml) - Configuration file webdefault.xml for server JETTY (used together with --config)
-* ENV_REPO_WEBXML default:web.xml) - Configuration file for databases as JNDI and for server JETTY (used together with --config)
-* ENV_REPO_WEBPHP default:php.ini) - Configuration file for PHP for Quercus (used together with --config)
-* ENV_REPO_XML (default:repo.xml) - Configuration file for ProReports server (used together with --config)
-* ENV_REPO_VER (default:version.php) - Configuration file for web application ProReports (used together with --config)
+* ENV_REPO_REPSERVER_CONF default:repserver.properties) - Configuration file for RepServer (embedded WWW server in ProReports)
+* ENV_REPO_KEYSTORE_SERVER default:repserver.ks) - Configuration file  keystore  for server RepServer
+* ENV_REPO_KEYSTORE_CLIENT default:repclient.ks) - Configuration file  truststore for server RepServer (if you want mTLS configuring)
+* ENV_REPO_KEYFILE default:keyfile.txt) - File with key for encrypt data (encenc.sh script)
+* ENV_REPO_LOGO_FILE default:logom.png) - File with logo for simple reports (if you want own logo in simple reports)
+* ENV_REPO_WEBXML default:web.xml) - Configuration file for databases as JNDI and for server RepServer
+* ENV_REPO_WEBPHP default:php.ini) - Configuration file for PHP for Quercus 
+* ENV_REPO_XML (default:repo.xml) - Configuration file for ProReports server 
+* ENV_REPO_VER (default:version.php) - Configuration file for web application ProReports 
 * ENV_KRB5_REALM (default:xxx) - Configuration for KERBEROS authentication
 * ENV_KRB5_KDC (default:-xxx) - Configuration for KERBEROS authentication
 * ENV_MAIL_DBG (default:false) - Debug for email sending
