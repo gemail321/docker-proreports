@@ -17,10 +17,11 @@ RUN microdnf install -y \
     zlib \
     gzip \
     python3 \
+    tar \
     && microdnf clean all
     
 RUN cd /usr/ && \
-    curl -k "https://s3.eu-central-1.amazonaws.com/proreports/ProReports-v${VERSION}-utf8/ProReports.utf8-lin.tar.gz" -o - | tar xvzf - &&\
+    curl  "https://s3.eu-central-1.amazonaws.com/proreports/ProReports-v${VERSION}-utf8/ProReports.utf8-lin.tar.gz" -o - | tar xvzf - &&\
     useradd -U prorepo && \
     chown -R prorepo:prorepo ProReports.utf8 && \
     cd /usr/ProReports.utf8 
