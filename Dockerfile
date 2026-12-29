@@ -21,7 +21,6 @@ RUN microdnf install -y \
     
 RUN cd /usr/ && \
     curl "https://s3.eu-central-1.amazonaws.com/proreports/ProReports-v${VERSION}-utf8/ProReports.utf8-lin.tar.gz" -o - | tar xvzf - &&\
-    rpm -e --nodeps sqlite-libs && \
     useradd -U prorepo && \
     chown -R prorepo:prorepo ProReports.utf8 && \
     cd /usr/ProReports.utf8 
