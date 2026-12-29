@@ -19,6 +19,7 @@ RUN microdnf install -y \
     python3 \
     tar \
     shadow-utils \
+    libxcrypt-compat \
     && microdnf clean all
     
 RUN cd /usr/ && \
