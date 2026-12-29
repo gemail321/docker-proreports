@@ -18,6 +18,7 @@ RUN microdnf install -y \
     gzip \
     python3 \
     tar \
+    shadow-utils \
     && microdnf clean all
     
 RUN cd /usr/ && \
