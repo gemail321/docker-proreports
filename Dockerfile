@@ -20,6 +20,7 @@ RUN microdnf install -y \
     tar \
     shadow-utils \
     libxcrypt-compat \
+    procps \
     && microdnf clean all
     
 RUN cd /usr/ && \
