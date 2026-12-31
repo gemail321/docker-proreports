@@ -3,7 +3,7 @@ MAINTAINER IT-DT team (service@it-dt.pl)
 
 ENV PATH=$PATH:/usr/ProReports.utf8
 ENV VERSION=3.2.29h.r64
-ENV RELEASE=261226
+ENV RELEASE=261231
 ENV JAVA_HOME=/usr/ProReports.utf8/JRE/openjdk1.8.0_514
 ENV TZ=Europe/Warsaw
 
